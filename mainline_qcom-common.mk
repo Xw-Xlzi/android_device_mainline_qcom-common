@@ -32,12 +32,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(MAINLINE_QCOM_COMMON_PATH)/media/media_profiles.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_V1_0.xml
 
-# Mountpoint
-PRODUCT_PACKAGES += \
-    mainline_qcom-common_vendor_dsp_mountpoint \
-    mainline_qcom-common_vendor_firmware_gen_mountpoint \
-    mainline_qcom-common_vendor_firmware_mnt_mountpoint
-
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += \
     $(MAINLINE_QCOM_COMMON_PATH)/overlays/overlay
