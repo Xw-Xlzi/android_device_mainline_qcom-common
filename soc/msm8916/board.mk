@@ -20,7 +20,7 @@ TARGET_CPU_ABI := arm64-v8a
 TARGET_CPU_ABI2 :=
 TARGET_CPU_VARIANT := generic
 
-ifneq ($(TARGET_SUPPORTS_32_BIT_APPS),false)
+ifneq ($(TARGET_2ND_ARCH),)
 TARGET_2ND_ARCH := arm
 TARGET_2ND_ARCH_VARIANT := armv7-a-neon
 TARGET_2ND_CPU_ABI := armeabi-v7a

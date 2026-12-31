@@ -1,14 +1,17 @@
 [
   {
     "repository": "android_device_mainline_common",
-    "target_path": "device/mainline/common"
+    "target_path": "device/mainline/common",
+    "branch": "lineage-20"
   },
   {
     "repository": "android_external_tinyhal",
-    "target_path": "external/tinyhal"
+    "target_path": "external/tinyhal",
+    "branch": "lineage-20.0"
   },
   {
     "repository": "android_hardware_sony_timekeep",
-    "target_path": "hardware/sony/timekeep"
+    "target_path": "hardware/sony/timekeep",
+    "branch": "lineage-20"
   }
 ]
