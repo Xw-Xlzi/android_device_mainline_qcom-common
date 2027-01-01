@@ -35,7 +35,7 @@ TARGET_LK2ND_PLATFORM := msm8916
 
 # Boot parameters
 MAINLINE_QCOM_SOC_ANDROIDBOOT_PARAMS := \
-    androidboot.boot_devices=soc@0/7824900.mmc
+    androidboot.boot_devices=soc/7824900.mmc
 
 # Kernel
 BOARD_KERNEL_BASE := 0x80000000
