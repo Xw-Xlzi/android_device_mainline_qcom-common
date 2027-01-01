@@ -8,6 +8,7 @@ import /vendor/etc/init/hw/init.mainline.qcom.${ro.vendor.qcom.soc.family}.rc
 
 # /dev/block/bootdevice symlink
 on init
+    wait /dev/block/platform/${ro.boot.boot_devices} 5
     symlink /dev/block/platform/${ro.boot.boot_devices} /dev/block/bootdevice
 
 # Firmware generation
