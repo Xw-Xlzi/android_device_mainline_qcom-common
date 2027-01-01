@@ -5,4 +5,5 @@
 
 # /dev/block/bootdevice symlink
 on init
+    wait /dev/block/platform/${ro.boot.boot_devices} 5
     symlink /dev/block/platform/${ro.boot.boot_devices} /dev/block/bootdevice
